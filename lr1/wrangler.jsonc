@@ -1,0 +1,12 @@
+{
+  "name": "lr1-bikes",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lr1-db",
+      "database_id": "6362fd19-3c98-4e60-999e-2fe3c81cffc0"
+    }
+  ]
+}
